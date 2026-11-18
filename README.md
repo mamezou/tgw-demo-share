@@ -1,3 +1,5 @@
+> **このリポジトリは 2026-11-18 に [training-demos の aws/advanced-architecting-on-aws/tgw-demo-share](https://github.com/mamezou/training-demos/tree/main/aws/advanced-architecting-on-aws/tgw-demo-share) へ移しました。** これからの更新は移動先で行います。このリポジトリはアーカイブして、更新しません。
+
 # AWS Transit Gateway ハンズオンガイド
 
 ## 概要
